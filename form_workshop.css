@@ -1,5 +1,5 @@
 body {
-    background:black url(Images/background.jpg) top center no-repeat;
+    background:black url(Images/background.jpg) center no-repeat;
     display: flex;
     justify-content: center;
     flex-direction: column;
@@ -17,7 +17,13 @@ body {
     margin-bottom: 5px;
     width: 600px;
     box-sizing: border-box;
-    background: url(Images/transparent_white.png);
+    /* use explicit background properties so the PNG's transparent areas show through */
+    background-image: url(Images/transparent_white.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: transparent;
+    border-radius: 10px;
     text-align: center;
 }
 
@@ -41,7 +47,20 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background: url(Images/transparent_white.png);
+    background-image: url(Images/transparent_white.png);
+    border-radius: 10px;
+}
+
+#reservation-form h2 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+    font-weight: normal;
+}
+
+#reservation-form h3 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+    font-weight: lighter;
 }
 
 #reservation-form label {
@@ -56,6 +75,7 @@ body {
     padding-left: 10px;
     height: 30px;
     box-sizing: border-box;
+    border-radius: 10px 10px 0 0;
 }
 
 #reservation-form input {
@@ -63,9 +83,13 @@ body {
     height: 35px;
     padding: 8px 10px;
     margin-bottom: 15px;
+    margin-top: 0; 
     font-size: 1.25rem;
     font-family: cursive;
     border: 1px solid #ccc;
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+    background-color: #ffffff;
     box-sizing: border-box;
 }
 
@@ -76,6 +100,7 @@ body {
     border: none;
     font-weight: bold;
     transition: background-color 0.2s;
+    border-radius: 10px;
 }
 
 footer {
