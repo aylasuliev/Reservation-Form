@@ -1,0 +1,85 @@
+body {
+    background:black url(Images/background.jpg) top center no-repeat;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    margin: 0;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #212121;
+}
+
+.intro-container {
+    border: 9px solid black;
+    padding: 5px;
+    margin-bottom: 5px;
+    width: 600px;
+    box-sizing: border-box;
+    background: url(Images/transparent_white.png);
+    text-align: center;
+}
+
+.intro-container h1 {
+    font-size: 2.75rem;
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.intro-container p{
+    color: #4b4848;
+    font-size: 1.25rem;
+    font-weight: lighter;
+}
+
+#reservation-form {
+    border: 9px solid white;
+    padding: 50px;
+    width: 600px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: url(Images/transparent_white.png);
+}
+
+#reservation-form label {
+    width: 275px;
+    background-color: #323131;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    height: 30px;
+    box-sizing: border-box;
+}
+
+#reservation-form input {
+    width: 275px;
+    height: 35px;
+    padding: 8px 10px;
+    margin-bottom: 15px;
+    font-size: 1.25rem;
+    font-family: cursive;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+#reservation-form input[type="submit"] {
+    background: #8f1717;
+    color: white;
+    padding: 5px;
+    border: none;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+footer {
+    color: rgb(190, 190, 190);
+    font-weight: lighter;
+    font-size: 1.25rem;
+}
